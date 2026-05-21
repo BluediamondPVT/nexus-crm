@@ -1,0 +1,2 @@
+MONGODB_URI=mongodb+srv://websolutionsbdit_db_user:ESVw6rEJNJdFxQ19@cluster0.r1gsfmz.mongodb.net/?appName=Cluster0
+JWT_SECRET=super_secret_key_nexus_crm_123
