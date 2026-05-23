@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 
-export function middleware(request) {
+// Yahan naam 'middleware' se badal ke 'proxy' kar diya
+export function proxy(request) {
   const path = request.nextUrl.pathname;
 
   // Define public paths that don't require authentication

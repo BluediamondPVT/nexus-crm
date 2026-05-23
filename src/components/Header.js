@@ -21,9 +21,7 @@ export default function Header() {
       </div>
 
       <div className="flex items-center space-x-4">
-        <Button variant="ghost" size="icon" className="text-gray-500">
-          <Bell className="h-5 w-5" />
-        </Button>
+        
         <Avatar className="h-8 w-8 cursor-pointer border">
           <AvatarImage src="https://github.com/shadcn.png" />
           <AvatarFallback>JD</AvatarFallback>
